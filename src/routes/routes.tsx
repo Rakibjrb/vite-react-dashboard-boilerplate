@@ -17,7 +17,7 @@ const router = createBrowserRouter([
   {
     path: "/dashboard",
     element: (
-      <ProtectedRoute allowedRoles={["manager", "admin"]}>
+      <ProtectedRoute allowedRoles={["admin"]}>
         <App />
       </ProtectedRoute>
     ),
